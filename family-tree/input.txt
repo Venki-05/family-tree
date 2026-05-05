@@ -1,0 +1,5 @@
+ADD_CHILD Flora Charlie Male
+ADD_CHILD Flora Angela Female
+GET_RELATIONSHIP Charlie Siblings
+GET_RELATIONSHIP Angela Brother
+GET_RELATIONSHIP Flora Son
